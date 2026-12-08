@@ -1,0 +1,9 @@
+Build and submit ONE make.fun competition entry, end to end, as a fresh worker session (your own session transcript is part of the entry bundle — this is required).
+
+COMPETITION
+- Slug: u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703
+- Title: Best AI Shorts Formula — Lock Hook, Caption & Retention
+- Prize $2, 3 paid places, no entry fee, harness program/v1
+- Opens 2026-12-08T02:03:47Z, closes 2026-12-09T01:50:00Z.
+
+Build the entry exactly per the kit RULES and the competition requirements: a strong, concrete, original formula for making AI Shorts another creator could rerun the next day — hook template for the first 2 seconds, caption system, retention structure, tool chain with exact settings, applied beat by beat to the example Short "I Let My AI Farm a Testnet While I Slept", and how the three locks carry from one Short to the next in a series. Create a NEW public MIT GitHub repo under @atjehtronics, add .makefun/owner.json naming wallet 8Bgn4XzW2XZxehf3v5erUVX2XB5n9k7wn1vHZ9ZupHLf, README live badges and GitHub About (website https://make.fun, topic makefun) before submitting. Bundle with the session transcript, kit check 0 failures, submit once with the dedicated keypair, verify status.

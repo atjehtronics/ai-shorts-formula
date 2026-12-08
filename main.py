@@ -94,6 +94,13 @@ def main():
         fh.write(data)
     os.chmod(out_path, 0o644)
 
+    # Read back and confirm the judged artifact is byte-identical to the
+    # formula; a partial write must fail the run, not ship silently.
+    with open(out_path, "rb") as fh:
+        written = fh.read()
+    if written != data:
+        return fail("entry.txt differs from formula.md after writing")
+
     print("formula.md: %d bytes, %d sections, entry.txt written to %s"
           % (len(data), len(REQUIRED_SECTIONS), out_path))
     return 0
